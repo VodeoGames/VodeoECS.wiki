@@ -471,9 +471,10 @@ public class PlayerInputs : MonoBehaviour
     }
 }
 
+```
+
 Similarly, MonoBehaviour scripts can also listen to events that are emitted by ECS Systems, allowing for two-way interactions. This can be useful for example if your project relies on built-in Unity functionality that is only available when using GameObjects, or if you use the ECS framework for simulation but MonoBehaviour scripts for UI, etc.
 
-```
 
 ## Using Prototypes
 
