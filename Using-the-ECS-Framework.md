@@ -4,7 +4,7 @@ If you haven't already, check out [[ECS Basics]] before reading this!
 
 ## Scene Setup
 
-The ECS framework is capable of providing an almost complete alternative to ECS GameObjects. At the level of the Unity scene editor, therefore, not much typically happens. In order for the ECS framework to run, the scene must contain a single object with a "Main" MonoBehaviour script attached, which takes care of setting up the ECS framework and initializing Systems. Work with the ECS is then mostly done through C# classes and structs that are not MonoBehaviours.
+The ECS framework is capable of providing an almost complete alternative to Unity GameObjects. At the level of the Unity scene editor, therefore, not much typically happens. In order for the ECS framework to run, the scene must contain a single object with a "Main" MonoBehaviour script attached, which takes care of setting up the ECS framework and initializing Systems. Work with the ECS is then mostly done through C# classes and structs that are not MonoBehaviours.
 
 One significant exception is anything to do with user input, which will typically be processed by a MonoBehaviour script (whether the Main script or a separrate one) and interact with ECS Systems through ECS Events. Another one is the Standard Object Render System, which uses Unity GameObjects dynamically-created at runtime in order to render 3D models. There is also a Standard Mesh Render System which renders meshes efficiently without making use of Unity GameObjects or the Unity Scene graph, but using the built-in Unity GameObject system can allow for animation support and other advanced features.
 
