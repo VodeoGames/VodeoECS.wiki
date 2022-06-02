@@ -35,7 +35,7 @@ It’s possible to use the Vodeo ECS framework at different levels of abstractio
 
 1. Create a new Unity project
 
-2. In the Package Manager click on the "+" button then "Add package from git URL" and copy paste this URL: https://github.com/JoachimDL/VodeoECS/
+2. In the Package Manager click on the "+" button then "Add package from git URL" and copy paste this URL: https://github.com/VodeoGames/VodeoECS/
 
 3. If you'd like to check out the sample demonstration (recommended if you're new to the framework!) Open the "Samples" dropdown and import the sample. Then load up the imported scene in your Samples folder!
 
